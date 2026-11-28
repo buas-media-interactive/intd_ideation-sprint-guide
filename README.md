@@ -1,0 +1,1 @@
+# intd_ideation-sprint-guide
